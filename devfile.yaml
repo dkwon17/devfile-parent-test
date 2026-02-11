@@ -4,4 +4,4 @@ attributes:
 parent:
   uri: https://raw.githubusercontent.com/cgruver/devfile-parent-test/refs/heads/main/devfile-parent-clg.yaml
 metadata:
-  name: devfile-parent-test
+  name: devfile-parent-test-no-components
